@@ -1,0 +1,48 @@
+[
+  {
+    "home_team": "Flamengo",
+    "away_team": "Palmeiras",
+    "score": "2-2",
+    "home_formation": "4-2-3-1",
+    "away_formation": "3-5-2",
+    "tactical_highlights": ["Flamengo criou por dentro", "Palmeiras atacou segunda bola", "ambos sofreram em transição"],
+    "observed_points": ["dados mockados", "jogo usado apenas como exemplo de memória tática"]
+  },
+  {
+    "home_team": "São Paulo",
+    "away_team": "Corinthians",
+    "score": "1-0",
+    "home_formation": "4-1-4-1",
+    "away_formation": "4-4-2",
+    "tactical_highlights": ["São Paulo controlou posse", "Corinthians baixou bloco", "poucos espaços centrais"],
+    "observed_points": ["dados mockados", "pressão média gerou recuperações laterais"]
+  },
+  {
+    "home_team": "Botafogo",
+    "away_team": "Fluminense",
+    "score": "1-1",
+    "home_formation": "4-3-3",
+    "away_formation": "4-2-3-1",
+    "tactical_highlights": ["Botafogo acelerou pelos lados", "Fluminense tentou saída curta", "pressão inicial mudou o ritmo"],
+    "observed_points": ["dados mockados", "espaço nas costas apareceu após perda"]
+  },
+  {
+    "home_team": "Grêmio",
+    "away_team": "Internacional",
+    "score": "0-0",
+    "home_formation": "4-2-3-1",
+    "away_formation": "4-1-4-1",
+    "tactical_highlights": ["meio-campo congestionado", "muitas disputas por segunda bola", "pouca profundidade"],
+    "observed_points": ["dados mockados", "ambos protegeram corredor central"]
+  },
+  {
+    "home_team": "Atlético Mineiro",
+    "away_team": "Santos",
+    "score": "3-1",
+    "home_formation": "3-4-3",
+    "away_formation": "4-3-3",
+    "tactical_highlights": ["Atlético pressionou alto", "Santos sofreu com bola aérea", "diagonais criaram chances"],
+    "observed_points": ["dados mockados", "faltas laterais foram risco para o mandante"]
+  }
+]
+

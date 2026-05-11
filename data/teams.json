@@ -1,0 +1,103 @@
+[
+  {
+    "name": "Flamengo",
+    "coach": "Treinador Exemplo Rubro-Negro",
+    "stadium": "Maracanã",
+    "common_formations": ["4-2-3-1", "4-3-3"],
+    "playing_style": "Posse agressiva, amplitude pelos pontas e pressão pós-perda.",
+    "strengths": ["qualidade entrelinhas", "força no ataque posicional", "bola parada ofensiva"],
+    "weaknesses": ["espaço nas costas dos laterais", "risco em transição defensiva", "dependência de criação central"],
+    "key_players": ["Victor Sales", "Pedro Luz", "Igor Nunes", "Henrique Barros"]
+  },
+  {
+    "name": "Palmeiras",
+    "coach": "Treinador Exemplo Alviverde",
+    "stadium": "Allianz Parque",
+    "common_formations": ["4-2-3-1", "3-5-2"],
+    "playing_style": "Jogo vertical, pressão coordenada e forte ataque à segunda bola.",
+    "strengths": ["transição ofensiva", "compactação sem bola", "força aérea"],
+    "weaknesses": ["dificuldade contra bloco muito baixo", "espaço atrás dos alas", "criação pode ficar direta demais"],
+    "key_players": ["Bruno Viana", "Renato Nobre", "André Ramos", "Rafael Monte"]
+  },
+  {
+    "name": "São Paulo",
+    "coach": "Treinador Exemplo Tricolor",
+    "stadium": "Morumbi",
+    "common_formations": ["4-1-4-1", "4-3-3"],
+    "playing_style": "Construção apoiada, ocupação racional dos corredores e meio-campo técnico.",
+    "strengths": ["controle de posse", "meias com bom passe", "saída apoiada"],
+    "weaknesses": ["ritmo de recomposição", "pouca profundidade em alguns cenários", "vulnerabilidade no rebote"],
+    "key_players": ["Caio Borges", "Samuel Leite", "Yuri Amaral", "Felipe Andrade"]
+  },
+  {
+    "name": "Corinthians",
+    "coach": "Treinador Exemplo Alvinegro",
+    "stadium": "Neo Química Arena",
+    "common_formations": ["4-4-2", "4-2-3-1"],
+    "playing_style": "Bloco competitivo, jogo por corredor e ataques com segunda bola.",
+    "strengths": ["duelos defensivos", "jogo emocional em casa", "bolas paradas defensivas"],
+    "weaknesses": ["criação contra linha baixa", "distância entre meio e ataque", "saída sob pressão"],
+    "key_players": ["Raul Mendes", "Gustavo Prado", "Leandro Farias", "João Ferraz"]
+  },
+  {
+    "name": "Botafogo",
+    "coach": "Treinador Exemplo Alvinegro Carioca",
+    "stadium": "Nilton Santos",
+    "common_formations": ["4-3-3", "4-2-3-1"],
+    "playing_style": "Transições rápidas, pontas agressivos e pressão no primeiro passe.",
+    "strengths": ["velocidade pelos lados", "ataque ao espaço", "pressão inicial"],
+    "weaknesses": ["proteção da entrada da área", "controle emocional após sofrer gol", "defesa de cruzamentos longos"],
+    "key_players": ["Arthur Diniz", "Marcelo Reis", "Natan Rocha", "Vitor Paiva"]
+  },
+  {
+    "name": "Grêmio",
+    "coach": "Treinador Exemplo Gremista",
+    "stadium": "Arena do Grêmio",
+    "common_formations": ["4-2-3-1", "3-5-2"],
+    "playing_style": "Ataque apoiado, uso de referência ofensiva e laterais participativos.",
+    "strengths": ["presença de área", "cruzamentos", "experiência em gestão de ritmo"],
+    "weaknesses": ["campo às costas dos laterais", "pressão alta adversária", "lentidão em recomposição longa"],
+    "key_players": ["Daniel Vargas", "Luan Cardoso", "Rômulo Pacheco", "Breno Nunes"]
+  },
+  {
+    "name": "Internacional",
+    "coach": "Treinador Exemplo Colorado",
+    "stadium": "Beira-Rio",
+    "common_formations": ["4-1-4-1", "4-2-3-1"],
+    "playing_style": "Meio-campo intenso, circulação curta e pressão por encaixes.",
+    "strengths": ["compactação central", "volantes técnicos", "pressão coordenada"],
+    "weaknesses": ["espaço no lado oposto", "risco em bola aérea defensiva", "ataque pode depender do meia central"],
+    "key_players": ["Otávio Braga", "César Lima", "Mauro Rangel", "Enrico Reis"]
+  },
+  {
+    "name": "Atlético Mineiro",
+    "coach": "Treinador Exemplo Atleticano",
+    "stadium": "Arena MRV",
+    "common_formations": ["4-3-3", "3-4-3"],
+    "playing_style": "Ataque intenso, pressão alta e agressividade em duelos.",
+    "strengths": ["força física", "pressão alta", "ataque por diagonais"],
+    "weaknesses": ["faltas próximas da área", "espaço entre zagueiro e ala", "gestão de vantagem"],
+    "key_players": ["Eduardo Tavares", "Mário César", "Kevin Lopes", "Samuel Rocha"]
+  },
+  {
+    "name": "Fluminense",
+    "coach": "Treinador Exemplo Tricolor Carioca",
+    "stadium": "Maracanã",
+    "common_formations": ["4-2-3-1", "4-3-3"],
+    "playing_style": "Posse paciente, aproximações curtas e saída desde o goleiro.",
+    "strengths": ["triangulações", "controle territorial", "qualidade no passe curto"],
+    "weaknesses": ["risco na saída curta", "bolas nas costas da linha", "defesa de transição longa"],
+    "key_players": ["Leonardo Amaral", "Cauã Moreira", "Pablo Figueiredo", "Renan Dias"]
+  },
+  {
+    "name": "Santos",
+    "coach": "Treinador Exemplo Santista",
+    "stadium": "Vila Belmiro",
+    "common_formations": ["4-3-3", "4-4-2"],
+    "playing_style": "Ataque leve, aceleração pelos pontas e valorização de jovens técnicos.",
+    "strengths": ["1x1 ofensivo", "mobilidade no ataque", "velocidade de transição"],
+    "weaknesses": ["duelos aéreos defensivos", "regularidade sem bola", "controle de ritmo contra pressão"],
+    "key_players": ["Miguel Arantes", "Rafael Souto", "Caio Ribeiro", "Ícaro Gomes"]
+  }
+]
+

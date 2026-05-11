@@ -1,0 +1,113 @@
+[
+  {
+    "team": "Flamengo",
+    "buildup": "saída curta com zagueiros abertos e volante dando apoio frontal",
+    "pressing": "pressão alta após perda, com ponta fechando passe por dentro",
+    "defensive_block": "bloco médio-alto com laterais agressivos",
+    "offensive_transition": "aceleração pelos pontas e meia atacando entrelinha",
+    "defensive_transition": "pressão imediata, mas vulnerável se o primeiro combate é superado",
+    "attacking_set_pieces": "bloqueios para liberar zagueiro no segundo pau",
+    "defensive_set_pieces": "mista, com zona na pequena área e encaixes nos principais cabeceadores",
+    "vulnerabilities": ["costas dos laterais", "intervalo entre volante e zagueiros", "faltas laterais contra"]
+  },
+  {
+    "team": "Palmeiras",
+    "buildup": "saída alternada entre construção curta e bola direta no atacante",
+    "pressing": "pressão por gatilhos, especialmente passe lateralizado",
+    "defensive_block": "bloco médio compacto com linhas próximas",
+    "offensive_transition": "ataque rápido no primeiro passe vertical",
+    "defensive_transition": "reação forte no centro e cobertura dos zagueiros",
+    "attacking_set_pieces": "ataque ao primeiro pau e bloqueio para segunda bola",
+    "defensive_set_pieces": "zona forte na pequena área com sobra na entrada",
+    "vulnerabilities": ["espaço atrás dos alas", "previsibilidade contra bloco baixo", "dependência de segunda bola"]
+  },
+  {
+    "team": "São Paulo",
+    "buildup": "saída apoiada com volante fixo e laterais em alturas alternadas",
+    "pressing": "pressão média orientada para o lado",
+    "defensive_block": "bloco médio com proteção central",
+    "offensive_transition": "primeiro passe curto para organizar avanço",
+    "defensive_transition": "recomposição por dentro antes de saltar no portador",
+    "attacking_set_pieces": "cobranças fechadas buscando bloqueio no miolo da área",
+    "defensive_set_pieces": "zona e perseguições curtas nos cabeceadores",
+    "vulnerabilities": ["rebote na entrada da área", "pouca profundidade", "lateral exposto se o ponta não recompõe"]
+  },
+  {
+    "team": "Corinthians",
+    "buildup": "saída mais direta quando pressionado, com apoio do volante",
+    "pressing": "pressão média por encaixes individuais",
+    "defensive_block": "bloco médio-baixo competitivo",
+    "offensive_transition": "busca rápida por corredor e pivô",
+    "defensive_transition": "retorno em duas linhas e proteção da área",
+    "attacking_set_pieces": "bola parada buscando zagueiros e segunda bola",
+    "defensive_set_pieces": "mista, com foco em proteger primeira trave",
+    "vulnerabilities": ["saída sob pressão", "distância entre setores", "criação previsível pelo lado"]
+  },
+  {
+    "team": "Botafogo",
+    "buildup": "saída curta objetiva para liberar pontas em vantagem",
+    "pressing": "pressão alta nos primeiros minutos e gatilho no passe recuado",
+    "defensive_block": "bloco médio com extremos recompondo",
+    "offensive_transition": "ataque ao espaço em velocidade",
+    "defensive_transition": "tentativa de contra-pressão com risco no rebote central",
+    "attacking_set_pieces": "jogada curta para cruzamento com melhor ângulo",
+    "defensive_set_pieces": "zona com atenção ao segundo pau",
+    "vulnerabilities": ["entrada da área", "cruzamento no segundo pau", "controle após sofrer gol"]
+  },
+  {
+    "team": "Grêmio",
+    "buildup": "saída apoiada com laterais altos e meia aproximando",
+    "pressing": "pressão situacional, evitando bloco alto por longos períodos",
+    "defensive_block": "bloco médio com linha de quatro protegida por dois volantes",
+    "offensive_transition": "procura rápida pela referência e ataques pelo lado",
+    "defensive_transition": "recomposição mais conservadora, protegendo área",
+    "attacking_set_pieces": "cruzamentos fortes para presença de área",
+    "defensive_set_pieces": "zona baixa com encaixes nos principais cabeceadores",
+    "vulnerabilities": ["pressão alta adversária", "costas dos laterais", "transição defensiva longa"]
+  },
+  {
+    "team": "Internacional",
+    "buildup": "circulação curta com volante organizador",
+    "pressing": "pressão coordenada por encaixes no meio",
+    "defensive_block": "bloco médio compacto por dentro",
+    "offensive_transition": "meia central acelera para pontas atacarem intervalo",
+    "defensive_transition": "fechamento imediato do corredor central",
+    "attacking_set_pieces": "variação curta e bola na segunda trave",
+    "defensive_set_pieces": "zona central, com risco no segundo pau",
+    "vulnerabilities": ["lado oposto da pressão", "bola aérea defensiva", "dependência do meia central"]
+  },
+  {
+    "team": "Atlético Mineiro",
+    "buildup": "saída curta com opção de inversão rápida para ponta",
+    "pressing": "pressão alta agressiva, tentando roubar no terço final",
+    "defensive_block": "bloco alto/médio com duelos fortes",
+    "offensive_transition": "diagonais dos pontas e chegada do meia",
+    "defensive_transition": "contra-pressão intensa, mas sujeita a faltas",
+    "attacking_set_pieces": "bola forte no primeiro pau e rebote preparado",
+    "defensive_set_pieces": "marcações individuais nos melhores cabeceadores",
+    "vulnerabilities": ["faltas próximas da área", "espaço entre zagueiro e ala", "campo às costas da pressão"]
+  },
+  {
+    "team": "Fluminense",
+    "buildup": "saída curta desde o goleiro com aproximações por dentro",
+    "pressing": "pressão pós-perda curta, priorizando recuperar perto da bola",
+    "defensive_block": "bloco médio com linhas tentando manter posse após roubo",
+    "offensive_transition": "preferência por pausar e reorganizar a posse",
+    "defensive_transition": "risco se a primeira pressão não encurta o portador",
+    "attacking_set_pieces": "jogada ensaiada curta para cruzamento atrasado",
+    "defensive_set_pieces": "zona com atenção ao rebote frontal",
+    "vulnerabilities": ["erro na saída curta", "bola nas costas da linha", "transição longa adversária"]
+  },
+  {
+    "team": "Santos",
+    "buildup": "saída simples para acelerar nos pontas",
+    "pressing": "pressão inicial por energia dos atacantes",
+    "defensive_block": "bloco médio/baixo com recomposição dos extremos",
+    "offensive_transition": "aceleração imediata em condução ou passe diagonal",
+    "defensive_transition": "recomposição ainda irregular pelos lados",
+    "attacking_set_pieces": "escanteios abertos para ataque em movimento",
+    "defensive_set_pieces": "zona vulnerável a bloqueios físicos",
+    "vulnerabilities": ["duelos aéreos", "espaço entre lateral e zagueiro", "perda no passe vertical"]
+  }
+]
+

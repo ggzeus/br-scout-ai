@@ -1,0 +1,2 @@
+"""Local football analysis tools."""
+
